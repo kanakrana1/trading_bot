@@ -1,0 +1,3 @@
+2026-04-22 11:05:48,215 - INFO - Limit Order Success: {}
+2026-04-22 11:11:14,738 - INFO - Limit Order Success: {}
+2026-04-22 11:13:25,234 - ERROR - Limit Order Failed: APIError(code=-2014): API-key format invalid.
